@@ -8,8 +8,8 @@ import { join } from "node:path";
 const LINE =
   "Grandma's rendang, eaten with bare hands on her kitchen floor while rain hammered the tin roof — smoke, chilli, and the feeling that nothing bad could ever happen.";
 
-// The gate allows 1-200 characters; this sentence is 168. Refuse to write
-// anything longer, or anything with leading or trailing whitespace, so a
+// The gate allows 1-200 characters; this sentence is 163 characters,
+// well inside the gate. Refuse to write anything longer, or anything with
 // future edit can never break the gate.
 if (LINE.length < 1 || LINE.length > 200 || LINE.trim() !== LINE) {
   throw new Error("entry must be one sentence, 1-200 characters");
